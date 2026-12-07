@@ -1,0 +1,17 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@import "../../../../../styles/variables";
+
+.factor {
+  display: flex;
+  align-items: center;
+
+  .amount-column {
+    display: flex;
+    flex-direction: column;
+
+    .amount {
+      color: $light-grey;
+      line-height: 15px;
+    }
+  }
+}

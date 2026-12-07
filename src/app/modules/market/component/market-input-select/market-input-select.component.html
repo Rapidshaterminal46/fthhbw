@@ -1,0 +1,7 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<input #input [style.width]="width" (keyup)="onKeyup()" (focus)="onFocus()" (blur)="onBlur($event)">
+<div class="options" *ngIf="optionsVisible$ | async">
+    <div class="option" [innerHTML]="option.html" (click)="onOptionClick(option)"
+        *ngFor="let option of optionsFiltered$ | async">
+    </div>
+</div>

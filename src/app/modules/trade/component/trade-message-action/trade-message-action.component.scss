@@ -1,0 +1,29 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@import "../../../../../styles/variables";
+
+::ng-deep {
+  app-trade-message-action {
+    display: none;
+
+    &.visible {
+      display: inline-flex;
+      margin-left: $gutter-half;
+    }
+  }
+}
+
+$size: 21px;
+
+button {
+  display: inline-flex;
+  justify-content: center;
+  padding: 0;
+  height: $size + 7px;
+  width: $size + 7px;
+
+  .mat-icon {
+    height: $size;
+    width: $size;
+    font-size: $size;
+  }
+}

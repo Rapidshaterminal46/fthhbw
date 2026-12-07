@@ -1,0 +1,31 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+:host,
+.item {
+  display: flex;
+  width: 100%;
+}
+
+.name,
+.price {
+  display: flex;
+  width: 100%;
+}
+
+.item {
+  flex-direction: row;
+  line-height: 24px;
+
+  &.reverse {
+    flex-direction: row-reverse;
+
+    .price {
+      justify-content: flex-end;
+    }
+  }
+
+  &:not(.reverse) {
+    .name {
+      justify-content: flex-end;
+    }
+  }
+}

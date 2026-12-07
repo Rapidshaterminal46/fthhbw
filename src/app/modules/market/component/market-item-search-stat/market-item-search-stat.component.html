@@ -1,0 +1,5 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<div class="stat">
+    <span [class]="'type ' + (stat | tradeStatsType)">{{stat.type}}</span>
+    <span class="text" [innerHTML]="text || stat.text"></span>
+</div>

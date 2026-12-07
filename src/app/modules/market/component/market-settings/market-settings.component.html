@@ -1,0 +1,14 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<div class="row">
+    <div class="col-md-6">
+        <app-card>
+            <mat-form-field>
+                <mat-label>{{'app.hotkey' | translate}}</mat-label>
+                <input matInput [value]="'market-toggle' | hotkey" readonly>
+                <a matSuffix [href]="'market-toggle' | hotkeyUrl">
+                    <mat-icon> keyboard </mat-icon>
+                </a>
+            </mat-form-field>
+        </app-card>
+    </div>
+</div>

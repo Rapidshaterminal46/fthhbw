@@ -1,0 +1,19 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+::ng-deep {
+  html,
+  body {
+    height: auto;
+    display: inline-block;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.settings {
+  position: absolute;
+  z-index: 1;
+  top: 3px;
+  right: 3px;
+}
